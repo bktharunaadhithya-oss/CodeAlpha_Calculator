@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Scientific Calculator – Tharun</title>
+  <meta name="description"
+    content="A glowing standard and scientific calculator with live results, keyboard support and calculation history.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Figtree:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <h1>Calculator</h1>
+    <div class="wrap">
+      <section class="calc" aria-label="Calculator">
+        <div class="top"><button class="hbtn" id="mtoggle" aria-pressed="false">Scientific</button><button class="hbtn"
+            id="htoggle" aria-expanded="false">History</button></div>
+        <div class="screen" aria-live="polite">
+          <div id="expr"></div>
+          <div id="res">0</div>
+        </div>
+        <div class="pad sp" id="scipad">
+          <button class="k s fn on" data-k="deg" id="degbtn" aria-label="Toggle degrees or radians">DEG</button>
+          <button class="k s" data-k="(">(</button>
+          <button class="k s" data-k=")">)</button>
+          <button class="k s" data-k="π" aria-label="Pi">π</button>
+          <button class="k s" data-k="e" aria-label="Euler's number">e</button>
+          <button class="k s" data-k="sin">sin</button>
+          <button class="k s" data-k="cos">cos</button>
+          <button class="k s" data-k="tan">tan</button>
+          <button class="k s" data-k="ln">ln</button>
+          <button class="k s" data-k="log">log</button>
+          <button class="k s" data-k="asin" aria-label="Inverse sine">sin⁻¹</button>
+          <button class="k s" data-k="acos" aria-label="Inverse cosine">cos⁻¹</button>
+          <button class="k s" data-k="atan" aria-label="Inverse tangent">tan⁻¹</button>
+          <button class="k s" data-k="√" aria-label="Square root">√</button>
+          <button class="k s" data-k="sq" aria-label="Square">x²</button>
+          <button class="k s" data-k="pow" aria-label="Power">xʸ</button>
+          <button class="k s" data-k="fact" aria-label="Factorial">n!</button>
+          <button class="k s" data-k="inv" aria-label="Reciprocal">1/x</button>
+          <button class="k s" data-k="exp" aria-label="e to the power">eˣ</button>
+          <button class="k s" data-k="10x" aria-label="10 to the power">10ˣ</button>
+        </div>
+        <div class="pad">
+          <button class="k fn" data-k="clear">AC</button>
+          <button class="k fn" data-k="back" aria-label="Backspace">⌫</button>
+          <button class="k fn" data-k="%">%</button>
+          <button class="k op" data-k="÷" aria-label="Divide">÷</button>
+          <button class="k" data-k="7">7</button>
+          <button class="k" data-k="8">8</button>
+          <button class="k" data-k="9">9</button>
+          <button class="k op" data-k="×" aria-label="Multiply">×</button>
+          <button class="k" data-k="4">4</button>
+          <button class="k" data-k="5">5</button>
+          <button class="k" data-k="6">6</button>
+          <button class="k op" data-k="−" aria-label="Subtract">−</button>
+          <button class="k" data-k="1">1</button>
+          <button class="k" data-k="2">2</button>
+          <button class="k" data-k="3">3</button>
+          <button class="k op" data-k="+" aria-label="Add">+</button>
+          <button class="k fn" data-k="neg" aria-label="Plus or minus">±</button>
+          <button class="k" data-k="0">0</button>
+          <button class="k" data-k=".">.</button>
+          <button class="k eq" data-k="=" aria-label="Equals">=</button>
+        </div>
+      </section>
+      <aside class="hist" id="hist" aria-label="History">
+        <div class="hhead">
+          <h2>History</h2><button class="hbtn" id="hclear">Clear</button>
+        </div>
+        <ul id="hlist"></ul>
+      </aside>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
