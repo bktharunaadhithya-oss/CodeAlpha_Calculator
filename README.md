@@ -2,7 +2,7 @@
 
 A glowing standard and scientific calculator built with HTML, CSS and JavaScript for the CodeAlpha Frontend Development internship (Task 2).
 
-**Live site:** https://bktharunaadhithya-oss.github.io/CodeAlpha_Calculator/
+**Live site:** [https://bktharunaadhithya-oss.github.io/CodeAlpha_Calculator/](https://bktharunaadhithya-oss.github.io/CodeAlpha_Calculator/)
 
 ## Features
 
